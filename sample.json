@@ -1,0 +1,27 @@
+{
+  "name": "Example App",
+  "url": "https://example.com",
+  "one_liner": "Tiny indie tool for notes",
+  "category": "productivity",
+  "platforms": [
+    "web",
+    "ios"
+  ],
+  "price_model": "freemium",
+  "location_guess": "San Francisco, USA",
+  "flags": [],
+  "indie_score": 0.8,
+  "app_of_day_score": 0.7,
+  "insight_bullets": [
+    "Fast to start",
+    "Nice onboarding"
+  ],
+  "trend_tags": [
+    "ai",
+    "personal-notes"
+  ],
+  "sources": [
+    "https://twitter.com/example/status/123"
+  ],
+  "first_seen_at": "2025-09-18"
+}
